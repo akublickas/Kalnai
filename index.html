@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Žygiai kalnais ir upėmis – gamtos kelionės, nuotykiai ir ramybė Lietuvos ir užsienio gamtoje.">
+  <title>Žygiai kalnais ir upėmis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Žygiai<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#apie">Apie</a></li>
+        <li><a href="#maršrutai">Maršrutai</a></li>
+        <li><a href="#patarimai">Patarimai</a></li>
+        <li><a href="#kontaktai" class="btn btn--small">Susisiekite</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Atidaryti meniu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <p class="hero-tag">Gamtos kelionės</p>
+        <h1>Kalnai virš debesų.<br>Upės po kojomis.</h1>
+        <p class="hero-lead">
+          Atraskite žygių magiją – nuo ramaus pasivaikščiojimo upės pakrante
+          iki įspūdingų kalnų viršūnių. Kiekvienas žingsnis – nauja istorija.
+        </p>
+        <div class="hero-actions">
+          <a href="#maršrutai" class="btn btn--primary">Peržiūrėti maršrutus</a>
+          <a href="#apie" class="btn btn--outline">Sužinoti daugiau</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>120+</strong>
+            <span>Maršrutų</span>
+          </div>
+          <div class="stat">
+            <strong>15</strong>
+            <span>Šalių</span>
+          </div>
+          <div class="stat">
+            <strong>8k+</strong>
+            <span>Keliautojų</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apie" class="section about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-card about-card--mountain">
+            <span class="about-icon" aria-hidden="true">⛰</span>
+            <h3>Kalnų žygiai</h3>
+            <p>Stulbinantys vaizdai, šviežias oras ir iššūkis, kuris stiprina kūną ir dvasią.</p>
+          </div>
+          <div class="about-card about-card--river">
+            <span class="about-icon" aria-hidden="true">〰</span>
+            <h3>Upių takai</h3>
+            <p>Ramus tempas, miško šnabždesys ir vandens melodija kiekviename žingsnyje.</p>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-tag">Apie mus</p>
+          <h2>Gamta kviečia – mes padedame atsakyti</h2>
+          <p>
+            Esame bendruomenė, kuri myli aktyvų poilsį gamtoje. Renkame geriausius
+            kalnų ir upių maršrutus, dalinamės patirtimi ir padedame tiek pradedantiesiems,
+            tiek patyrusiems žygeiviams rasti savo kitą nuotykį.
+          </p>
+          <ul class="about-list">
+            <li>Patikrinti ir saugūs maršrutai</li>
+            <li>Detalūs žemėlapiai ir aprašymai</li>
+            <li>Sezoninės rekomendacijos</li>
+            <li>Bendruomenės renginiai ir grupiniai žygiai</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="maršrutai" class="section routes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Populiarūs maršrutai</p>
+          <h2>Kur keliausite kitą kartą?</h2>
+        </div>
+        <div class="routes-grid">
+          <article class="route-card">
+            <div class="route-image route-image--1"></div>
+            <div class="route-body">
+              <span class="route-badge">Kalnai</span>
+              <h3>Aukštaitijos kalvų takas</h3>
+              <p>18 km žiedinis maršrutas su panoraminiais vaizdais ir senoviniais piliakalniais.</p>
+              <div class="route-meta">
+                <span>⏱ 6–7 val.</span>
+                <span>📏 Vidutinis</span>
+              </div>
+            </div>
+          </article>
+          <article class="route-card">
+            <div class="route-image route-image--2"></div>
+            <div class="route-body">
+              <span class="route-badge route-badge--river">Upės</span>
+              <h3>Nemuno pakrantės kelias</h3>
+              <p>Ramus 12 km žygis palei upę – idealus šeimoms ir savaitgaliui gamtoje.</p>
+              <div class="route-meta">
+                <span>⏱ 3–4 val.</span>
+                <span>📏 Lengvas</span>
+              </div>
+            </div>
+          </article>
+          <article class="route-card">
+            <div class="route-image route-image--3"></div>
+            <div class="route-body">
+              <span class="route-badge">Kalnai</span>
+              <h3>Žemaitijos miško kalnas</h3>
+              <p>Miškingas 24 km maršrutas su stačiomis atkarpomis ir natūraliais šaltiniais.</p>
+              <div class="route-meta">
+                <span>⏱ 8–9 val.</span>
+                <span>📏 Sunkus</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon">🥾</div>
+            <h3>Tinkama avalynė</h3>
+            <p>Kalnams – tvirti batai su geru sukibimu, upių takams – lengvesni, bet neperšlampantys.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🎒</div>
+            <h3>Minimalus krovinys</h3>
+            <p>Vanduo, užkandžiai, žemėlapis ir pirmosios pagalbos rinkinys – viskas, ko reikia dienos žygiui.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🌤</div>
+            <h3>Oro sąlygos</h3>
+            <p>Patikrinkite prognozę prieš išvyką. Kalnuose oras keičiasi greičiau nei tikėtumėte.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🌿</div>
+            <h3>Gerbite gamtą</h3>
+            <p>Pasiimkite šiukšles su savimi, likite takeliuose ir nepalikite jokių pėdsakų.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="patarimai" class="section tips">
+      <div class="container tips-inner">
+        <div class="tips-content">
+          <p class="section-tag">Patarimai pradedantiesiems</p>
+          <h2>Pirmas žygis? Pradėkite čia.</h2>
+          <ol class="tips-list">
+            <li>Pasirinkite lengvą maršrutą – iki 10 km ir minimalus aukštis.</li>
+            <li>Eikite su draugu arba prisijunkite prie grupinio žygio.</li>
+            <li>Pradėkite anksti ryte – turėsite daugiau laiko ir vėsesnį orą.</li>
+            <li>Informuokite artimuosius apie maršrutą ir grįžimo laiką.</li>
+          </ol>
+        </div>
+        <blockquote class="tips-quote">
+          <p>„Gamtoje kiekvienas žingsnis primena, kad pasaulis didesnis už mūsų rūpesčius.“</p>
+          <cite>— Bendruomenės narys</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="kontaktai" class="section cta">
+      <div class="container cta-inner">
+        <h2>Pasiruošę naujam nuotykiui?</h2>
+        <p>Užsisakykite naujienlaiškį ir gaukite naujausius maršrutus bei renginių datas.</p>
+        <form class="cta-form" action="#" method="post">
+          <label for="email" class="visually-hidden">El. paštas</label>
+          <input type="email" id="email" name="email" placeholder="jusu@elpastas.lt" required>
+          <button type="submit" class="btn btn--primary">Prenumeruoti</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">Žygiai<span>.</span></a>
+      <p>© 2026 Žygiai kalnais ir upėmis. Visos teisės saugomos.</p>
+      <div class="footer-links">
+        <a href="#apie">Apie</a>
+        <a href="#maršrutai">Maršrutai</a>
+        <a href="#kontaktai">Kontaktai</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('nav-links--open');
+      toggle.classList.toggle('nav-toggle--active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('nav-links--open');
+        toggle.classList.remove('nav-toggle--active');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
